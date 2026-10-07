@@ -1,0 +1,17 @@
+{
+  "name": "sorecrawling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SoreCrawling (sorc) - read-only, background social research crawling runtime.",
+  "bin": {
+    "sorc": "social-runtime/cli.js"
+  },
+  "scripts": {
+    "test": "node --test social-runtime/tests/*.test.js",
+    "check": "node social-runtime/tools/release-check.js",
+    "verify": "npm test && npm run check"
+  },
+  "dependencies": {
+    "playwright": "^1.63.0"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "edgeExecutable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "profileDir": "F:\\Codex\\SoreCrawling\\social-runtime\\profiles\\edge",
+  "pollMs": 2000,
+  "maxCrashRecoveries": 3,
+  "defaultOutputDir": "F:\\Codex\\SoreCrawling\\social-runtime\\outputs",
+  "threads": {
+    "maxRounds": 120,
+    "settleMs": 800,
+    "maxIdleRounds": 20
+  },
+  "linkedin": {
+    "profileDir": "F:\\Codex\\SoreCrawling\\social-runtime\\profiles\\linkedin-edge",
+    "maxPages": 100,
+    "pageSize": 50,
+    "maxUiExpansionRounds": 80,
+    "maxIdleRounds": 8
+  },
+  "safety": {
+    "policyVersion": 4,
+    "actionJitter": {
+      "enabled": true,
+      "minDelayMs": 1000,
+      "maxDelayMs": 5000
+    },
+    "graphql": {
+      "softPerMinute": 20,
+      "burstPerMinute": 25,
+      "sustainedWindowMinutes": 10,
+      "hardPerMinute": 30,
+      "hardPer10Minutes": 300,
+      "maxPagesPerParent": 30,
+      "minDelayMs": 250,
+      "throttleBackoffBaseMs": 60000,
+      "throttleBackoffMaxMs": 3600000
+    },
+    "maxTraversalRounds": 160,
+    "maxLaunches": 6,
+    "leaseStaleMs": 1800000
+  },
+  "linkedinSafety": {
+    "policyVersion": 1,
+    "actionJitter": {
+      "enabled": true,
+      "minDelayMs": 1000,
+      "maxDelayMs": 5000
+    },
+    "requests": {
+      "softPerMinute": 15,
+      "hardPerMinute": 25,
+      "hardPer10Minutes": 200
+    },
+    "defaultCooldownMs": 1800000,
+    "maxLaunches": 6,
+    "leaseStaleMs": 1800000
+  },
+  "runtimeVersion": "1.0.0",
+  "twitter": {
+    "python": "python",
+    "profileDir": "F:\\Codex\\SoreCrawling\\social-runtime\\profiles\\twitter-edge",
+    "timeoutMs": 120000,
+    "maxBufferBytes": 20971520
+  },
+  "facebook": {
+    "baseUrl": "https://www.socialcrawl.dev",
+    "timeoutMs": 45000,
+    "maxPages": 100,
+    "maxDepth": 3
+  },
+  "twitterSafety": {
+    "policyVersion": 1,
+    "actionJitter": {
+      "enabled": true,
+      "minDelayMs": 1000,
+      "maxDelayMs": 5000
+    },
+    "requests": {
+      "softPerMinute": 10,
+      "hardPerMinute": 20,
+      "hardPer10Minutes": 120
+    },
+    "defaultCooldownMs": 900000
+  },
+  "facebookSafety": {
+    "policyVersion": 1,
+    "actionJitter": {
+      "enabled": true,
+      "minDelayMs": 1000,
+      "maxDelayMs": 5000
+    },
+    "requests": {
+      "softPerMinute": 10,
+      "hardPerMinute": 20,
+      "hardPer10Minutes": 120
+    },
+    "defaultCooldownMs": 900000
+  }
+}
